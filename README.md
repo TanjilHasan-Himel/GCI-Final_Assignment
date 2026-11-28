@@ -101,4 +101,4 @@ See [methodology](METHODOLOGY.md), [references](REFERENCES.md) and [visual credi
 
 ## AI assistance
 
-ChatGPT/Codex substantially assisted research, coding, analysis, writing, visual design and review. Student understanding and final academic compliance remain the student's responsibility. No percentage of AI authorship has been measured and no AI chat URL has been invented.
+ChatGPT/Codex assisted with research, code, analysis and presentation preparation.
