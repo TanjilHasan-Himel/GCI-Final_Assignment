@@ -99,6 +99,4 @@ This repository contains the portfolio narrative, an aggregate seven-row model-r
 
 See [methodology](METHODOLOGY.md), [references](REFERENCES.md) and [visual credits](assets/SOURCES.txt).
 
-## AI assistance
 
-ChatGPT/Codex assisted with research, code, analysis and presentation preparation.
