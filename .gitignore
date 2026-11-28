@@ -1,0 +1,21 @@
+# Explicit public portfolio allowlist.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/METHODOLOGY.md
+!/REFERENCES.md
+!/findings/
+/findings/*
+!/findings/model-results.csv
+!/assets/
+/assets/*
+!/assets/SOURCES.txt
+!/assets/banners/
+/assets/banners/*
+!/assets/banners/setu/
+/assets/banners/setu/*
+!/assets/banners/setu/github-1200x400.png
+!/assets/previews/
+/assets/previews/*
+!/assets/previews/model-comparison.png

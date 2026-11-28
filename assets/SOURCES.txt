@@ -1,0 +1,10 @@
+PUBLIC PORTFOLIO VISUAL CREDITS
+
+banners/setu/github-1200x400.png: browser-rendered SETU student-project banner.
+Conceptual bridge illustration generated with ChatGPT image generation,28 November2026.
+It is not a photo of real customers or evidence of a measured business result.
+
+previews/model-comparison.png: rendered slide7 of the student's Version3 presentation.
+Contains aggregate validation model metrics, not customer-level data or course pages.
+
+The artwork is a student project identity, not an official GCI logo or endorsement.
